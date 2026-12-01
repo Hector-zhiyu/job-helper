@@ -5,7 +5,7 @@ AI 求职 Chrome 插件：在任何招聘网站上自动填写资料、搜索岗
 [English](#english) · 中文
 
 ## 安装
-1. 到 [Releases](../../releases) 页面下载最新的 `job-helper-vX.Y.zip`，解压。
+1. 到 [Releases](../../releases) 页面下载最新的 `job-helper-vX.Y.Z.zip`，解压。
 2. 在 Chrome 打开 `chrome://extensions`，打开右上角的“开发者模式”。
 3. 点“加载已解压的扩展程序”，选择解压出来的文件夹。
 4. 点工具栏上的“求职助手”图标打开侧边栏：
@@ -55,7 +55,7 @@ npm run zip        # 打包成 job-helper.zip
 
 **Job Helper** is an AI Chrome extension for job hunting. It works on any job site: it fills in your profile, finds jobs, applies to them and tracks your progress. All data stays in your own browser.
 
-- **Install**: download the latest `job-helper-vX.Y.zip` from [Releases](../../releases) and unzip it. Open `chrome://extensions`, turn on Developer mode, click **Load unpacked**, and pick the folder.
+- **Install**: download the latest `job-helper-vX.Y.Z.zip` from [Releases](../../releases) and unzip it. Open `chrome://extensions`, turn on Developer mode, click **Load unpacked**, and pick the folder.
 - **Set up**: open **Settings** (the gear icon) and connect an AI provider: Claude, DeepSeek, Qwen, or any OpenAI-compatible API. Then import your resume in **Profile**. You can switch the interface to English under **Settings → Interface language**.
 - **Features**:
   - Fill any application form.
