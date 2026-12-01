@@ -1,0 +1,42 @@
+body { min-height: 100vh; }
+.topstripe { height: 6px; }
+.dhead { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; padding: 28px 32px 8px; }
+.dhead h1 { font-size: 30px; font-weight: 700; letter-spacing: -.01em; }
+.lede { color: var(--graphite); font-size: 14px; margin-top: 4px; }
+.tools { display: flex; gap: 8px; flex-wrap: wrap; }
+.tools .input { width: auto; min-width: 150px; }
+
+.figures { display: flex; gap: 36px; flex-wrap: wrap; padding: 16px 32px 20px; border-bottom: 1px solid var(--rule); }
+.fig b { display: block; font-size: 26px; font-weight: 700; line-height: 1.1; }
+.fig span { color: var(--graphite); font-size: 12.5px; }
+
+.upcoming { padding: 16px 32px 0; }
+.upcoming h2 { font-size: 13px; color: var(--graphite); font-weight: 500; margin-bottom: 6px; }
+.upcoming ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+.upcoming button { display: flex; gap: 10px; align-items: baseline; border: 0; background: var(--sheet); border-radius: 10px; padding: 8px 12px; cursor: pointer; box-shadow: inset 3px 0 var(--red); }
+.upcoming time { color: var(--red); font-weight: 600; }
+.upcoming span { color: var(--graphite); }
+
+.board { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 14px; padding: 20px 32px 40px; overflow-x: auto; align-items: start; }
+.col { min-height: 260px; border-radius: var(--r-panel); padding: 10px; background: #ECEFEE; transition: background .15s; }
+.col.over { background: var(--wash); box-shadow: inset 0 0 0 2px var(--blue); }
+.col-h { display: flex; align-items: center; gap: 10px; padding: 2px 4px 10px; }
+.col-h h3 { font-size: 14px; font-weight: 600; }
+.stamp { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; border: 2px dashed; font-weight: 700; font-size: 13px; transform: rotate(-10deg); background: #fff; }
+.card { background: var(--sheet); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; cursor: grab; outline-offset: 2px; }
+.card:hover { box-shadow: 0 0 0 1px #C9CFD5; }
+.card h4 { margin: 0; font-size: 13.5px; font-weight: 600; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.card p { margin: 2px 0 0; color: var(--ink); font-size: 12.5px; }
+.card footer { display: flex; flex-wrap: wrap; gap: 4px 8px; margin-top: 8px; font-size: 11.5px; align-items: center; }
+.card .when { margin-left: auto; }
+.card .iv { color: var(--red); font-weight: 600; margin-left: auto; }
+.salary { color: var(--red); font-weight: 600; }
+.col-empty { text-align: center; color: #A3A9B2; font-size: 12px; padding: 18px 0; border: 1.5px dashed #D3D8DC; border-radius: 10px; margin: 0; }
+.more { text-align: center; }
+
+.scrim { position: fixed; inset: 0; background: rgba(23, 32, 46, .42); display: grid; place-items: center; z-index: 30; padding: 20px; }
+.dialog { width: min(580px, 100%); max-height: 92vh; overflow: auto; background: var(--sheet); border-radius: 16px; padding: 22px 24px; }
+.dialog h2 { font-size: 18px; margin-bottom: 14px; }
+.hist { margin: 4px 0 0; line-height: 1.8; }
+.dlg-acts { display: flex; gap: 8px; align-items: center; margin-top: 16px; }
+@media (max-width: 720px) { .dhead, .figures, .board, .upcoming { padding-left: 16px; padding-right: 16px; } .figures { gap: 20px; } }
